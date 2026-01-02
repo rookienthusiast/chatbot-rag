@@ -1,0 +1,143 @@
+\documentclass[12pt, a4paper]{report}
+
+% ==================== PAKET DASAR ====================
+\usepackage[utf8]{inputenc}
+\usepackage[indonesian]{babel} % Pengaturan Bahasa Indonesia
+\usepackage{graphicx}      % Untuk memasukkan gambar
+\usepackage{geometry}      % Untuk mengatur margin
+\usepackage{setspace}      % Untuk mengatur spasi baris
+\usepackage{times}         % Menggunakan font Times New Roman (pendekatan)
+\usepackage{titlesec}      % Mengatur format judul bab/subbab
+\usepackage{tocloft}       % Mengatur daftar isi
+\usepackage[hidelinks]{hyperref} % Link interaktif di PDF
+\usepackage{natbib}        % Manajemen daftar pustaka (bisa diganti biblatex)
+
+% ==================== PENGATURAN HALAMAN ====================
+% Margin: Kiri 4cm, Kanan 3cm, Atas 3cm, Bawah 3cm
+\geometry{
+    left=4cm,
+    right=3cm,
+    top=3cm,
+    bottom=3cm
+}
+
+% Spasi 1.15
+\setstretch{1.15}
+
+% ==================== PENGATURAN JUDUL BAB & SUBBAB ====================
+% Format BAB 1 (Tengah, Bold, Uppercase)
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\centering\fontsize{14}{16}\selectfont} % Format label (BAB 1)
+  {\MakeUppercase{\chaptertitlename} \thechapter} % Label
+  {1ex} % Jarak antara BAB X dan JUDUL
+  {\MakeUppercase} % Judul di-uppercase
+
+% Format Sub-bab 1.1 (Kiri, Bold)
+\titleformat{\section}
+  {\normalfont\bfseries\fontsize{12}{14}\selectfont}
+  {\thesection}
+  {1em}
+  {}
+
+% Format Sub-sub-bab 1.1.1 (Kiri, Bold)
+\titleformat{\subsection}
+  {\normalfont\bfseries\fontsize{12}{14}\selectfont}
+  {\thesubsection}
+  {1em}
+  {}
+
+% Mengatur jarak sebelum/sesudah judul
+\titlespacing{\chapter}{0pt}{-20pt}{20pt}
+\titlespacing{\section}{0pt}{12pt}{6pt}
+\titlespacing{\subsection}{0pt}{12pt}{6pt}
+
+% ==================== PENGATURAN DAFTAR ISI ====================
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}} % Titik-titik untuk chapter di daftar isi
+
+% ==================== DATA SKRIPSI ====================
+\title{\textbf{ANALISIS IMPLEMENTASI HYBRID RULE-BASED DAN LLM GEMINI DENGAN METODE RAG PADA CHATBOT WEBSITE KATALOG KOS}}
+\author{Muhammad Nizar Arhamni\\NIM. 5302422064}
+\date{Tahun 2025}
+
+% ==================== DOKUMEN UTAMA ====================
+\begin{document}
+
+% --- HALAMAN AWAL (Angka Romawi) ---
+\pagenumbering{roman}
+
+% 1. Sampul (Cover)
+\begin{titlepage}
+    \centering
+    % Logo Universitas (Ganti nama file logo sesuai file Anda di folder gambar)
+    % \includegraphics[width=4cm]{gambar/logo_univ.png} \par
+    \vspace{1cm}
+    
+    {\fontsize{14}{16}\selectfont \bfseries PROPOSAL SKRIPSI \par}
+    \vspace{1.5cm}
+    
+    {\fontsize{16}{18}\selectfont \bfseries \MakeUppercase{ANALISIS IMPLEMENTASI HYBRID RULE-BASED DAN LLM GEMINI DENGAN METODE RAG PADA CHATBOT WEBSITE KATALOG KOS} \par}
+    \vspace{1.5cm}
+    
+    Diajukan sebagai salah satu syarat untuk memperoleh gelar Sarjana\par
+    \vspace{2cm}
+    
+    {\bfseries Oleh:}\par
+    {\bfseries Muhammad Nizar Arhamni}\par
+    {\bfseries NIM. 5302422064}\par
+    \vspace{3cm}
+    
+    {\bfseries PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER}\par
+    {\bfseries FAKULTAS TEKNIK}\par
+    {\bfseries UNIVERSITAS NEGERI SEMARANG}\par
+    {\bfseries TAHUN 2025}\par
+\end{titlepage}
+
+% 2. Halaman Persetujuan Pembimbing (Placeholder)
+\chapter*{PERSETUJUAN PEMBIMBING}
+\addcontentsline{toc}{chapter}{PERSETUJUAN PEMBIMBING}
+\begin{center}
+    Proposal skripsi ini telah disetujui oleh pembimbing untuk diajukan ke sidang seminar proposal.
+    \vspace{2cm}
+    
+    Pembimbing,\par
+    \vspace{2cm}
+    \underline{\textbf{Nama Dosen Pembimbing}}\par
+    NIP. 123456789
+\end{center}
+\newpage
+
+% 3. Daftar Isi
+\tableofcontents
+\newpage
+
+% 4. Daftar Gambar, Tabel, dll (Opsional)
+\listoftables
+\addcontentsline{toc}{chapter}{DAFTAR TABEL}
+\newpage
+
+\listoffigures
+\addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
+\newpage
+
+% --- BAGIAN UTAMA (Angka Arab) ---
+\pagenumbering{arabic}
+
+% Memasukkan Bab-bab dari file terpisah
+\include{bab/bab1}
+\include{bab/bab2}
+\include{bab/bab3}
+
+% --- BAGIAN AKHIR ---
+% Daftar Pustaka
+% Pastikan file referensi.bib ada dan diisi
+\bibliographystyle{apalike} % Gaya kutipan (bisa diganti sesuai panduan)
+\bibliography{referensi}
+\addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}
+
+% Lampiran
+\appendix
+\chapter{LAMPIRAN}
+\section*{Lampiran 1: Biodata Penulis}
+\section*{Lampiran 2: SK Pembimbing}
+
+\end{document}

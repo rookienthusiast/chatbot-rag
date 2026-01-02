@@ -1,0 +1,98 @@
+\chapter{KAJIAN PUSTAKA}
+
+\section{Tinjauan Pustaka}
+Dalam bab ini, peneliti meninjau 10 penelitian terdahulu yang relevan dengan pengembangan \textit{chatbot} pada platform berbasis website dan aplikasi, mulai dari metode konvensional hingga pendekatan kecerdasan buatan modern. Tinjauan ini bertujuan untuk memetakan perkembangan teknologi dan mengidentifikasi celah (\textit{gap}) penelitian yang menjadi dasar pengembangan solusi dalam skripsi ini.
+
+\subsection{Chatbot Berbasis Pola (Pattern Matching)}
+Penelitian pertama oleh \citet{Andi2023} mengembangkan \textit{chatbot} untuk \textit{e-commerce} menggunakan metode \textit{Artificial Intelligence Markup Language} (AIML). Penelitian ini bertujuan mengotomatisasi layanan pelanggan toko \textit{online}. Hasilnya, sistem mampu merespons pertanyaan pembeli secara instan. Namun, kelemahannya adalah pola percakapan sangat kaku; \textit{chatbot} gagal merespons jika pengguna menggunakan kata kunci yang tidak ada dalam basis pengetahuan AIML. Peneliti menyarankan perlunya integrasi dengan metode pemrosesan bahasa alami agar lebih fleksibel.
+
+Senada dengan itu, \citet{Rina2021} merancang \textit{chatbot} untuk UMKM menggunakan \textit{Whatsapp Gateway} dengan logika sederhana. Tujuannya adalah mempermudah pemesanan produk lewat pesan instan. Meskipun efektif dari sisi aksesibilitas pengguna, sistem ini memiliki ketergantungan tinggi pada stabilitas platform pihak ketiga (\textit{Whatsapp API}) dan memiliki keterbatasan fitur antarmuka dibandingkan \textit{chatbot} berbasis web.
+
+\citet{NabihaRiandika2024} menerapkan metode \textit{Rule-Based} menggunakan kerangka kerja \textit{Dialogflow} pada website layanan publik. Penelitian ini berhasil menciptakan asisten virtual yang akurat untuk menjawab FAQ (\textit{Frequently Asked Questions}). Kelemahannya, proses pemeliharaan sistem menjadi rumit seiring bertambahnya aturan (\textit{rules}) percakapan, dan sistem tidak mampu menangani pertanyaan di luar skenario yang dilatih.
+
+\subsection{Chatbot Berbasis Machine Learning Klasik}
+Beralih ke metode statistik, \citet{Sari2024} mengimplementasikan kombinasi metode \textit{TF-IDF} dan \textit{Cosine Similarity} untuk menghitung kemiripan teks pertanyaan pengguna dengan basis data jawaban. Hasil pengujian menunjukkan fleksibilitas yang lebih baik dibanding AIML karena sistem dapat mengenali pertanyaan yang memiliki makna mirip meski susunan katanya berbeda. Namun, akurasinya menurun drastis ketika pengguna menggunakan kalimat panjang atau istilah baru yang tidak ada dalam korpus latih (*training data*).
+
+\citet{Kurniawan2023} memanfaatkan algoritma \textit{Naive Bayes} untuk menganalisis sentimen pengguna dalam interaksi \textit{chatbot} layanan publik. Fokus penelitian ini adalah pada klasifikasi keluhan warga. Hasilnya cukup baik untuk kategori sederhana, namun metode ini memiliki kelemahan dalam memahami konteks kalimat yang bertingkat atau ambigu, sehingga sering terjadi kesalahan klasifikasi niat (*intent*) pengguna.
+
+\citet{Puspitasari2022} menggunakan metode \textit{Decision Tree} untuk \textit{chatbot} kesehatan ibu hamil (Posyandu). Keunggulan metode ini adalah alur diagnosa yang terstruktur dan aman secara medis. Namun, kelemahannya adalah interaksi terasa seperti formulir bertingkat yang membosankan (*rigid*), bukan seperti percakapan alami selayaknya manusia.
+
+\subsection{Chatbot Berbasis Deep Learning dan LLM}
+Perkembangan \textit{Deep Learning} membawa kemajuan signifikan. \citet{Budi2022} mengembangkan \textit{chatbot} sekolah menggunakan algoritma \textit{Long Short-Term Memory} (LSTM). Tujuannya adalah agar sistem dapat mengingat konteks percakapan sebelumnya. Hasilnya sistem lebih cerdas secara kontekstual, namun kelemahan utamanya adalah kebutuhan sumber daya komputasi yang besar dan waktu pelatihan (\textit{training}) yang sangat lama serta membutuhkan ribuan data latih agar model stabil.
+
+Terobosan terbaru menggunakan \textit{Large Language Model} (LLM) dilakukan oleh \citet{Efendi2025} yang menerapkan Gemini API pada layanan akademik. Hasilnya sangat memuaskan dari sisi keluwesan bahasa (\textit{naturalness}); \textit{chatbot} mampu menyusun jawaban panjang yang koheren. Namun, peneliti menemukan kelemahan fatal yaitu \textit{hallucination}, di mana LLM terkadang memberikan informasi prosedur akademik yang salah atau mengarang fakta yang tidak ada dalam aturan kampus.
+
+\subsection{Chatbot Hybrid dan NL2SQL}
+Menyadari kelemahan masing-masing metode, \citet{Alvin2025} mengusulkan pendekatan \textit{Hybrid} yang menggabungkan \textit{Rule-Based} dan LLM. Sistem menggunakan aturan untuk menu navigasi standar, dan LLM untuk obrolan bebas. Hasilnya menunjukkan efisiensi token (biaya lebih murah) dan respon lebih terkendali. Namun, penelitian ini belum sepenuhnya mengintegrasikan data dinamis *real-time* dari database.
+
+Terakhir, \citet{Li2024} meneliti teknologi \textit{Natural Language to SQL} (NL2SQL). Penelitian ini tidak hanya fokus pada percakapan, tapi pada kemampuan menerjemahkan bahasa manusia menjadi *query* database. Hasilnya sangat akurat untuk pengambilan data spesifik (seperti stok barang), namun teknologinya masih jarang diterapkan secara penuh pada antarmuka \textit{chatbot} publik karena risiko keamanan injeksi SQL jika tidak diproteksi dengan baik.
+
+\section{Landasan Teori}
+
+\subsection{Sistem Informasi Berbasis Web}
+Sistem informasi berbasis web adalah kombinasi dari teknologi informasi dan aktivitas orang yang menggunakan teknologi itu untuk mendukung operasi dan manajemen \citep{Yusma2021}. Dalam konteks pencarian hunian, website berfungsi sebagai platform katalog yang memungkinkan pengguna mengakses data (seperti lokasi, harga, dan fasilitas kos) melalui peramban (\textit{browser}) tanpa perlu menginstal aplikasi tambahan. Kualitas website diukur berdasarkan pilar \textit{WebQual 4.0} yaitu \textit{Usability}, \textit{Information Quality}, dan \textit{Service Interaction} \citep{Roz2020}.
+
+\subsection{Artificial Intelligence (AI) dan Chatbot}
+\textit{Artificial Intelligence} (AI) adalah cabang ilmu komputer yang menekankan pada pengembangan intelijen mesin, pola berpikir, dan bekerja seperti manusia. Salah satu implementasi populer AI adalah \textit{Chatbot}. \textit{Chatbot} didefinisikan sebagai program komputer yang dirancang untuk mensimulasikan percakapan intelektual dengan satu atau lebih manusia baik melalui audio maupun teks \citep{Prayogo2025}. Berdasarkan cara kerjanya, \textit{chatbot} dibagi menjadi dua kategori utama: \textit{Rule-Based} (berbasis aturan tetap) dan \textit{AI-Based} (berbasis pembelajaran mesin).
+
+\subsection{Metode Rule-Based}
+Metode \textit{Rule-Based} bekerja berdasarkan sekumpulan aturan yang telah didefinisikan sebelumnya, biasanya dalam bentuk struktur pohon keputusan (\textit{Decision Tree}) atau logika \textit{If-Then-Else}. Menurut \citet{NabihaRiandika2024}, sistem ini memetakan input pengguna secara langsung ke respons yang sesuai jika pola kata kunci ditemukan. Keunggulan utamanya adalah respons yang cepat dan terkendali, namun kelemahannya adalah ketidakmampuan menangani variasi bahasa di luar aturan.
+
+\subsection{Large Language Model (LLM) dan Google Gemini}
+\textit{Large Language Model} (LLM) adalah model pembelajaran mesin yang dilatih pada korpus data teks dalam skala masif sehingga mampu memahami, memprediksi, dan menghasilkan teks bahasa manusia dengan koherensi tinggi \citep{SaktiWiradinata2025}. Google Gemini adalah salah satu model LLM multimodal mutakhir yang dikembangkan oleh Google DeepMind. Keunggulan Gemini terletak pada arsitektur \textit{MoE (Mixture-of-Experts)} dan *context window* yang besar hingga 1 juta token, memungkinkannya memproses dokumen panjang tanpa kehilangan konteks \citep{Gemini2025, Omar2025}.
+
+\subsection{Retrieval-Augmented Generation (RAG)}
+RAG adalah teknik yang mengoptimalkan *output* LLM dengan mereferensikan basis pengetahuan (*knowledge base*) otoritatif di luar data pelatihannya sebelum menghasilkan respons \citep{Lewis2020}.
+Proses RAG terdiri dari tiga tahap:
+\begin{enumerate}
+    \item \textbf{Retrieval (Pengambilan):} Sistem mencari dokumen relevan dari database vektor berdasarkan kueri pengguna.
+    \item \textbf{Augmentation (Pengayaan):} Dokumen yang ditemukan digabungkan dengan kueri asli sebagai konteks tambahan.
+    \item \textbf{Generation (Pembangkitan):} LLM menghasilkan jawaban berdasarkan konteks yang telah diperkaya tersebut.
+\end{enumerate}
+
+Inti dari proses \textit{retrieval} adalah menghitung kemiripan antara pertanyaan pengguna dan dokumen menggunakan rumus \textit{Cosine Similarity}:
+
+\begin{equation}
+\text{Cosine Similarity}(A, B) = \frac{A \cdot B}{\|A\| \|B\|} = \frac{\sum_{i=1}^{n} A_i B_i}{\sqrt{\sum_{i=1}^{n} A_i^2} \sqrt{\sum_{i=1}^{n} B_i^2}}
+\end{equation}
+
+Dimana $A$ dan $B$ adalah vektor dari pertanyaan dan dokumen. Semakin nilai mendekati 1, semakin mirip dokumen tersebut dengan pertanyaan \citep{Sari2024}.
+
+\subsection{Natural Language to SQL (NL2SQL)}
+NL2SQL adalah tugas penerjemahan semantik di mana kalimat bahasa alami diubah menjadi pernyataan \textit{Structured Query Language} (SQL) yang dapat dieksekusi \citep{Li2024}. Teknologi ini memungkinkan pengguna bertanya "Tampilkan kos di bawah 1 juta" dan sistem menerjemahkannya menjadi:
+\begin{verbatim}
+SELECT * FROM kos WHERE harga < 1000000;
+\end{verbatim}
+Hal ini menjembatani kesenjangan antara pengguna awam dan kompleksitas struktur database relasional.
+
+\subsection{Pengujian Sistem (Evaluation Metrics)}
+Untuk mengukur kinerja chatbot, digunakan metrik evaluasi standar akurasi yaitu \textit{Precision}, \textit{Recall}, dan \textit{F1-Score} \citep{Andi2023}. Nilai ini didapatkan dari tabel \textit{Confusion Matrix} sebagai berikut:
+
+\begin{table}[h]
+\centering
+\caption{Confusion Matrix}
+\label{tab:confusion_matrix}
+\begin{tabular}{|c|c|c|}
+\hline
+\multirow{2}{*}{\textbf{Prediksi Sistem}} & \multicolumn{2}{c|}{\textbf{Kondisi Sebenarnya (Relevansi)}} \\ \cline{2-3} 
+ & \textbf{Relevan (True)} & \textbf{Tidak Relevan (False)} \\ \hline
+\textbf{Positif (Terambil)} & True Positive (TP) & False Positive (FP) \\ \hline
+\textbf{Negatif (Tidak Terambil)} & False Negative (FN) & True Negative (TN) \\ \hline
+\end{tabular}
+\end{table}
+
+Rumus perhitungannya adalah:
+
+\begin{equation}
+\text{Precision} = \frac{TP}{TP + FP}
+\end{equation}
+
+\begin{equation}
+\text{Recall} = \frac{TP}{TP + FN}
+\end{equation}
+
+\begin{equation}
+\text{F1-Score} = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
+\end{equation}
+
+Semakin tinggi nilai F1-Score, semakin baik keseimbangan sistem antara ketepatan jawaban dan kelengkapan informasi yang diberikan.

@@ -1,0 +1,57 @@
+\chapter{PENDAHULUAN}
+
+\section{Latar Belakang}
+Perpindahan penduduk antar daerah di Indonesia terus meningkat seiring dengan berkembangnya akses pendidikan tinggi, lapangan pekerjaan, dan peluang ekonomi, terutama di Pulau Jawa yang menjadi pusat kegiatan ekonomi dan pendidikan nasional. Pada tahun 2020, sekitar 56,7\% penduduk Indonesia tinggal di wilayah perkotaan, dan angka ini diperkirakan naik menjadi 66,6\% pada tahun 2035 \citep{bps2020}. Fenomena urbanisasi ini tidak hanya melibatkan mahasiswa, tetapi juga pekerja, profesional, dan keluarga yang berpindah ke kota-kota besar untuk menetap sementara. Kondisi tersebut berdampak langsung pada meningkatnya kebutuhan akan hunian sementara seperti rumah kontrak dan kos-kosan. Di Provinsi Jawa Tengah, jumlah mahasiswa aktif mencapai 678.569 orang pada tahun 2024, dengan Kota Semarang menyumbang 287.186 mahasiswa dari total tersebut. Jumlah mahasiswa yang tinggi ini menimbulkan permintaan besar terhadap ketersediaan kos dan hunian sementara di Semarang, menjadikannya salah satu faktor utama yang memengaruhi pasar hunian di wilayah tersebut.
+
+Saat ini, media sosial seperti Facebook, Instagram, dan grup komunitas \textit{online} sering dimanfaatkan oleh mahasiswa dan pekerja untuk mencari kos karena jangkauannya luas dan mudah diakses. Penelitian oleh \citet{VikaSafitriRahmayuniar2023} menunjukkan bahwa media sosial dipilih karena prosesnya cepat dan praktis, walaupun masih terdapat kendala terkait akurasi informasi dan kepercayaan terhadap pemilik kos. Meskipun begitu, sistem pencarian di media sosial belum efisien karena tidak memiliki fitur filterisasi yang terstruktur, sehingga pengguna harus menelusuri postingan satu per satu. Kondisi ini membuat proses pencarian menjadi lebih lama dan rawan kesalahan, terutama jika informasi yang dibagikan tidak diperbarui secara rutin \citep{Delvira2025}.
+
+Website kini menjadi salah satu alternatif yang lebih efektif dibandingkan media sosial dalam mencari hunian sementara. Melalui website katalog kos, pengguna dapat memanfaatkan sistem pencarian yang lebih terstruktur dengan fitur filter berdasarkan lokasi, harga, dan fasilitas. Dengan cara ini, pencarian hunian menjadi lebih cepat dan sesuai dengan preferensi pengguna tanpa harus menelusuri postingan satu per satu \citep{Yusma2021}. Namun, sebagian besar website katalog kos di Indonesia masih mengandalkan pencarian berbasis kata kunci sederhana dengan filter yang terbatas, sehingga hasil pencarian belum sepenuhnya relevan dengan kebutuhan pengguna. Kondisi ini dapat menurunkan efektivitas dan kepuasan pengguna \citep{Roz2020}. Penelitian oleh \citet{YogaPudyaArdhana2024} juga menunjukkan bahwa kurangnya fitur pencarian yang cerdas dan informasi yang sesuai kebutuhan membuat pengguna masih harus memilah data secara manual, sehingga proses menemukan kos yang tepat menjadi kurang efisien.
+
+Keterbatasan sistem pencarian baik di media sosial maupun di website tersebut membuka peluang penerapan kecerdasan buatan (\textit{Artificial Intelligence}) untuk meningkatkan personalisasi dan relevansi hasil pencarian. Salah satu bentuk penerapan kecerdasan buatan yang umum digunakan adalah \textit{chatbot} dengan metode \textit{rule-based}, yaitu sistem percakapan otomatis yang menggunakan logika “jika–maka” dengan jawaban yang sudah ditentukan. Metode ini mudah diimplementasikan, sehingga sering digunakan dalam pengembangan \textit{chatbot} \citep{Prayogo2025}. Meskipun \textit{chatbot} dengan \textit{rule-based} efektif dalam merespons percakapan sederhana, metode ini masih terbatas dalam merespons pertanyaan kompleks dengan bahasa sehari-hari. Bahkan penelitian oleh \citet{Alvin2025} menunjukkan bahwa \textit{chatbot} dengan \textit{rule-based} hanya dapat merespons percakapan terstruktur.
+
+Untuk mengatasi keterbatasan \textit{chatbot} berbasis \textit{rule-based}, diperlukan pendekatan yang mampu memahami bahasa pengguna secara lebih fleksibel dan kontekstual. Salah satu perkembangan terbaru dalam bidang kecerdasan buatan adalah penggunaan \textit{Large Language Model} (LLM), yang dirancang untuk memahami, menganalisis, dan menghasilkan teks dalam bahasa alami karena dilatih pada kumpulan data teks yang sangat besar, sehingga dapat menangkap konteks kalimat dengan lebih baik \citep{SaktiWiradinata2025}. Dalam pengembangan \textit{chatbot}, LLM telah diterapkan untuk memberikan respons terhadap pertanyaan pengguna secara interaktif dan berbasis teks alami, seperti yang ditunjukkan dalam penelitian pada layanan informasi akademik berbasis LLM \citep{Efendi2025}.
+
+Saat ini, ada berbagai jenis LLM yang populer di antaranya GPT, Claude, dan Gemini. Model-model ini mampu memproses teks, gambar, dan suara lebih baik dibandingkan \textit{chatbot} dengan \textit{rule-based} \citep{Anthropic2025, Gemini2025, Hua2025, OpenAI2025}. Dari berbagai model LLM yang ada, Gemini menjadi LLM paling baik dalam memahami konteks visual dan teks. Selain itu, Gemini juga menunjukkan akurasi jawaban yang lebih baik dibanding GPT ketika diberi tugas klasifikasi berbasis konteks. Hal ini dikarenakan Gemini memiliki kapasitas konteks (\textit{context window}) hingga jutaan token sehingga penalarannya lebih dalam dibandingkan LLM lainnya \citep{Kadiyala2024, Omar2025}.
+
+Meskipun LLM memiliki kemampuan yang kuat dalam memahami dan menghasilkan bahasa alami, penerapannya dalam sistem \textit{chatbot} masih memiliki keterbatasan ketika model hanya mengandalkan pengetahuan internal yang diperoleh pada saat proses pelatihan, karena informasi tersebut bersifat statis dan tidak selalu mencerminkan kondisi terkini \citep{Murtiyoso2025}. Keterbatasan ini dapat menyebabkan LLM menghasilkan jawaban yang kurang akurat atau tidak sepenuhnya sesuai dengan kebutuhan domain tertentu, terutama pada aplikasi yang bergantung pada data spesifik dan terus diperbarui, seperti sistem informasi hunian atau katalog kos \citep{Lewis2020}. Beberapa penelitian juga menunjukkan bahwa penggunaan LLM tanpa dukungan sumber data eksternal berisiko menimbulkan \textit{hallucination}, yaitu kondisi ketika model menghasilkan informasi yang tampak meyakinkan tetapi tidak didukung oleh fakta aktual \citep{Ji2023}.
+
+Untuk mengatasi permasalahan tersebut, pendekatan \textit{Retrieval-Augmented Generation} (RAG) diperkenalkan dengan mengombinasikan kemampuan generatif LLM dan proses pengambilan informasi dari basis pengetahuan eksternal yang relevan \citep{Lewis2020}. Integrasi RAG terbukti mampu meningkatkan akurasi, konsistensi faktual, dan relevansi jawaban karena respon yang dihasilkan tidak hanya bergantung pada pengetahuan internal model, tetapi juga didukung oleh data aktual dari sumber yang terverifikasi \citep{Murtiyoso2025}. Oleh karena itu, pendekatan RAG dinilai sesuai untuk diterapkan pada \textit{chatbot} website katalog kos agar informasi yang diberikan kepada pengguna tetap kontekstual, berbasis data, dan dapat dipercaya.
+
+Penelitian mengenai \textit{chatbot} pada website sudah pernah dilakukan. Salah satunya penelitian oleh \citet{NabihaRiandika2024} yang mengembangkan \textit{chatbot} berbasis \textit{rule-based} pada sebuah website. Hasilnya, \textit{chatbot} tersebut mampu menjawab pertanyaan sederhana dengan cepat sesuai pola yang telah diprogram. Namun, cara kerja seperti ini masih terbatas karena belum bisa memahami perbedaan gaya bahasa pengguna, konteks percakapan yang panjang, maupun kebutuhan yang lebih beragam. Keterbatasan inilah yang kemudian mendorong munculnya penelitian lain dengan pendekatan yang lebih fleksibel. Salah satunya dilakukan oleh \citet{Puspitasari2022} yang menggunakan metode \textit{decision tree}. Pendekatan ini memang lebih adaptif dibandingkan \textit{rule-based}, tetapi tetap belum mampu menangani percakapan yang kompleks, terutama dalam layanan dengan bidang khusus seperti rekomendasi tempat kos. Untuk mengatasi hal tersebut, \citet{Li2024} memperkenalkan teknologi \textit{Natural Language to SQL} (NL2SQL) yang dapat menerjemahkan pertanyaan dengan bahasa sehari-hari menjadi perintah pencarian data di dalam basis data. Teknologi ini memudahkan pengguna umum, bahkan yang tidak memahami bahasa pemrograman, untuk mendapatkan informasi secara langsung. Meskipun terbukti efektif, penerapan teknologi ini dalam bidang hunian atau kos-kosan masih sangat terbatas.
+
+Dengan demikian, penelitian ini bertujuan untuk mengembangkan \textit{chatbot} berbasis \textit{Hybrid} (\textit{Rule-based} dengan ekstraksi fitur RAG) yang didukung dengan LLM Gemini untuk meningkatkan ketepatan penerjemahan NL2SQL serta memberikan rekomendasi kos yang lebih sesuai dengan kebutuhan dan preferensi pengguna. Berdasarkan latar belakang tersebut, penulis bermaksud melakukan penelitian dengan judul “Analisis Implementasi Hybrid Rule-Based dan LLM Gemini dengan Metode RAG pada Chatbot Website Katalog Kos”.
+
+\section{Batasan Masalah}
+Agar penelitian ini lebih terarah, penulis membatasi masalah sebagai berikut:
+\begin{enumerate}
+    \item Implementasi chatbot hanya dilakukan pada platform Website Katalog Kos berbasis web.
+    \item LLM yang digunakan adalah Google Gemini via API.
+    \item Metode RAG digunakan khusus untuk mengambil data ketersediaan kamar dan harga dari database lokal.
+    \item Fitur Rule-Based menangani sapaan awal dan navigasi menu standar.
+\end{enumerate}
+
+\section{Rumusan Masalah}
+Berdasarkan latar belakang tersebut, rumusan masalah dalam penelitian ini adalah:
+\begin{enumerate}
+    \item Bagaimana merancang arsitektur sistem \textit{Hybrid Rule-Based} dan LLM Gemini dengan metode RAG pada chatbot?
+    \item Seberapa efektif penerapan metode RAG dalam meminimalisir halusinasi LLM pada konteks informasi data kos?
+    \item Bagaimana performa respon chatbot (akurasi dan kecepatan) dibandingkan dengan metode konvensional?
+\end{enumerate}
+
+\section{Tujuan Penelitian}
+Tujuan dari penelitian ini adalah:
+\begin{enumerate}
+    \item Merancang dan mengimplementasikan chatbot cerdas dengan metode Hybrid pada website katalog kos.
+    \item Menganalisis efektivitas RAG dalam meningkatkan akurasi jawaban chatbot terkait data kos.
+    \item Mengukur tingkat kepuasan pengguna terhadap interaksi chatbot yang dikembangkan.
+\end{enumerate}
+
+\section{Manfaat Penelitian}
+\subsection{Manfaat Teoretis}
+Penelitian ini diharapkan dapat memberikan kontribusi pada pengembangan ilmu komputer, khususnya dalam penerapan teknologi \textit{Natural Language Processing} (NLP) dan integrasi LLM dengan database relasional menggunakan metode RAG.
+
+\subsection{Manfaat Praktis}
+Secara praktis, penelitian ini diharapkan memberikan solusi bagi mahasiswa dalam mencari kos dengan lebih mudah, serta membantu pemilik kos dalam melayani pertanyaan calon penyewa secara otomatis 24 jam.
+
+\section{Kebaruan Penelitian}
+Kebaruan (\textit{Novelty}) dari penelitian ini terletak pada integrasi hibrida antara logika \textit{rule-based} sederhana untuk efisiensi biaya dan latensi, dengan kekuatan generatif LLM Gemini yang diperkuat RAG untuk konteks spesifik data hunian sewa di Indonesia, yang belum banyak dieksplorasi dibandingkan implementasi chatbot murni LLM atau murni Rule-Based.

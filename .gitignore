@@ -1,0 +1,19 @@
+# LaTeX Build Artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.lof
+*.lot
+
+# VS Code
+.vscode/
+
+# System
+Thumbs.db
+Desktop.ini
